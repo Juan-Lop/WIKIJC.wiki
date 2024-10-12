@@ -76,7 +76,8 @@ El pie de página contiene un aviso de derechos de autor.
 
 
 ### **Representacion:**
-![image](https://github.com/user-attachments/assets/484d163b-d207-4e7b-b95f-693504ca4826)
+![image](https://github.com/user-attachments/assets/51db16d0-08b3-4eff-adde-561dffedf2c5)
+
 
 
 
