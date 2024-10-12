@@ -68,7 +68,7 @@ El pie de página contiene un aviso de derechos de autor.
 
 ### **Detalles:**
 
-* El pie de página incluye el símbolo de derechos de autor (&copy;) y el año actual, 2024, junto con la marca "MiRed".
+* El pie de página incluye el símbolo de derechos de autor (&copy;) y el año actual, 2024, junto con la marca "Camello's Web".
 
 ### **Estilo:**
 
