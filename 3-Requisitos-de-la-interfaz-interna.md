@@ -12,3 +12,5 @@ https://github.com/Juan-Lop/WIKIJC/wiki/3.1-Caracteristicas-logicas-de-la-interf
 
 ## 3.4 Interfaces de comunicacion
 
+https://github.com/Juan-Lop/WIKIJC/wiki/3.4-Interfaces-de-comuncaci%C3%B2n
+
